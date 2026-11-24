@@ -9,3 +9,6 @@ coverage/
 
 # Local Netlify folder
 .netlify
+
+# Lean 4 build artifacts
+lean_verify/.lake/
